@@ -1,6 +1,6 @@
 ---
 name: gestures
-description: 손가락을 1:1로 따라가고 언제든 중단할 수 있는 드래그, 스와이프, 시트 상호작용을 만든다. 사용자가 드래그하거나, 스와이프하거나, 튕기거나, 길게 누르거나, 제스처로 닫는 것을 만들거나 고칠 때 쓴다. 드로어, 시트, 밀어서 닫는 토스트와 카드, 드래그로 순서 바꾸기, 당겨서 새로 고침, 길게 눌러 확인하기 같은 것이다. 제스처가 늦게 따라오거나, 손가락과 따로 놀거나, 손을 떼면 튀거나, 애니메이션 도중에 잡을 수 없을 때도 쓴다. 이런 말에 반응한다. gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, "doesn't follow my finger"(손가락을 안 따라와), "jumps when I let go"(손을 떼면 튀어), "can't grab it mid-animation"(움직이는 도중에 못 잡겠어).
+description: 손가락을 1:1로 따라가고 언제든 중단할 수 있는 드래그, 스와이프, 시트 상호작용을 만든다. 사용자가 드래그하거나, 스와이프하거나, 튕기거나, 길게 누르거나, 제스처로 닫는 것을 만들거나 고칠 때 쓴다. 드로어, 시트, 밀어서 닫는 토스트와 카드, 드래그로 순서 바꾸기, 당겨서 새로 고침, 길게 눌러 확인하기 같은 것이다. 제스처가 늦게 따라오거나, 손가락과 따로 놀거나, 손을 떼면 튀거나, 애니메이션 도중에 잡을 수 없을 때도 쓴다. 이런 말에 반응한다. gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, "doesn't follow my finger"(손가락을 안 따라와), "jumps when I let go"(손을 떼면 튀어), "can't grab it mid-animation"(움직이는 도중에 못 잡겠어).
 ---
 
 # 제스처로 움직이는 UI
@@ -9,7 +9,7 @@ description: 손가락을 1:1로 따라가고 언제든 중단할 수 있는 드
 
 ## 첫 결정: 직접 만들까, 있는 해법을 쓸까?
 
-드로어 제스처를 *제대로* 만들려면 관성 기반 드래그, 드래그 진행도에 맞춘 오버레이 불투명도, 속도를 고려한 닫기, 포커스 가두기, Escape로 닫기가 필요하다. 오후 한나절이 아니라 몇 주짜리 엣지 케이스다. **바텀 시트나 드로어에는 기본으로 [Vaul](https://vaul.emilkowal.ski/)을 쓴다.** Vaul은 바로 이것을 직접 짜기 어려워서 생겼다. 제스처를 직접 만드는 것은 그 상호작용을 다루는 라이브러리가 없을 때(직접 만든 스와이프 카드, 맞춤형 드래그 상호작용)뿐이다. 확신이 없으면 `../pick-ui-library/SKILL.md`를 읽는다.
+드로어 제스처를 *제대로* 만들려면 관성 기반 드래그, 드래그 진행도에 맞춘 오버레이 불투명도, 속도를 고려한 닫기, 포커스 가두기, Escape로 닫기가 필요하다. 오후 한나절이 아니라 몇 주짜리 엣지 케이스다. **바텀 시트나 드로어에는 기본으로 [Base UI의 Drawer](https://base-ui.com/react/components/drawer)를 쓴다**(`@base-ui/react/drawer`). 밀어서 닫기, 스냅 포인트, 포커스 가두기가 들어 있다. 이런 것은 직접 짜기 어렵다. 프로젝트가 이미 Vaul 같은 다른 드로어 라이브러리를 쓰고 있다면 그대로 둔다. 제스처를 직접 만드는 것은 그 상호작용을 다루는 라이브러리가 없을 때(직접 만든 스와이프 카드, 맞춤형 드래그 상호작용)뿐이다. 확신이 없으면 `../pick-ui-library/SKILL.md`를 읽는다.
 
 ## 모든 제스처의 두 단계
 
@@ -21,7 +21,7 @@ description: 손가락을 1:1로 따라가고 언제든 중단할 수 있는 드
 │         이징 없음. 지속 시간 없음. 스프링 없음. 요소가 곧 손가락이다.
 └── 아니요 → 놓기(RELEASE) 단계: 물리가 모션을 마무리한다.
           놓을 때의 속도를 넘겨받은 스프링, 또는 컴포넌트가 CSS로만 되어 있으면
-          (Vaul, 길게 눌러 확인하기) CSS 트랜지션. 키프레임은 절대 쓰지 않는다.
+          (Base UI Drawer, 길게 눌러 확인하기) CSS 트랜지션. 키프레임은 절대 쓰지 않는다.
 ```
 
 ### 추적 단계 규칙
@@ -73,18 +73,19 @@ const y = useMotionValue(0);
 
 `dragMomentum`은 기본으로 켜져 있다. 튕겨 보내는 카드에는 맞고 단순히 위치를 옮기는 데는 틀리다. 손가락이 멈춘 곳에 요소가 멈춰야 하면 끈다. 위 예시는 `onDragEnd`가 놓기를 자체 스프링에 넘기기 때문에 끈다. `dragConstraints`는 ref나 경계 객체를 받는다.
 
-## 스프링 없는 시트: Vaul 곡선
+## 스프링 없는 시트: iOS 시트 곡선
 
-Vaul은 크기를 작게 유지하려고 iOS 시트를 순수 CSS로 흉내 낸다. **500ms** 동안 `cubic-bezier(0.32, 0.72, 0, 1)`이다. 이 곡선은 시작이 아주 가파르다. 그래서 500ms라는 지속 시간에도 빠릿하게 느껴지면서 스프링처럼 부드럽게 내려앉는다. 여기서 규칙 두 가지가 나온다.
+Base UI의 Drawer는 스타일이 없으니 모션은 직접 써야 한다. Vaul이 순수 CSS로 iOS 시트를 흉내 낼 때 쓰는 곡선을 쓴다. **500ms** 동안 `cubic-bezier(0.32, 0.72, 0, 1)`이다. 이 곡선은 시작이 아주 가파르다. 그래서 500ms라는 지속 시간에도 빠릿하게 느껴지면서 스프링처럼 부드럽게 내려앉는다. 이 곡선을 쓸 때의 규칙은 세 가지다.
 
 - **작은 떠 있는 드로어**(화면 가장자리에 붙지 않은 것)는 200ms쯤으로 덮어쓴다. 500ms iOS 타이밍은 가장자리에 붙은 전체 너비 시트에서만 맞게 읽힌다.
   ```css
-  [data-vaul-drawer]  { transition: transform 0.2s cubic-bezier(0.165, 0.84, 0.44, 1); }
-  [data-vaul-overlay] { transition: opacity  0.2s cubic-bezier(0.165, 0.84, 0.44, 1); }
+  .DrawerPopup    { transition: transform 0.2s cubic-bezier(0.165, 0.84, 0.44, 1); }
+  .DrawerBackdrop { transition: opacity  0.2s cubic-bezier(0.165, 0.84, 0.44, 1); }
   ```
 - **컴포넌트는 하나의 덩어리처럼 느껴져야 한다.** 드로어가 200ms에 열리면 높이 변화와 콘텐츠 크로스페이드도 같은 타이밍 계열에 있어야 한다. 하위 애니메이션 하나만 느려도 전체가 망가진 것처럼 느껴진다.
+- **손가락이 닿아 있는 동안에는 트랜지션을 쓰지 않는다.** 드래그하는 동안 팝업에 `data-swiping`이 붙으므로 거기서 트랜지션을 끈다(`.DrawerPopup[data-swiping] { transition: none; }`). 그러지 않으면 드로어가 손가락 뒤로 끌려온다.
 
-드로어 안의 버튼을 누를 때 드래그가 시작되지 않도록 상호작용하는 자식에는 `data-vaul-no-drag`를 붙인다.
+드로어 안의 버튼을 누를 때 드래그가 시작되지 않도록 상호작용하는 자식에는 `data-base-ui-swipe-ignore`를 붙인다. 가로로 늘어선 칩 행처럼 한 축으로 스크롤되는 위젯에는 값을 `x`로 주어 세로 드래그로는 여전히 드로어가 움직이게 한다. Vaul에서는 이 속성이 `data-vaul-no-drag`다.
 
 ## 공간 일관성
 

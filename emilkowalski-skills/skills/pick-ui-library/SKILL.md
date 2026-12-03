@@ -32,7 +32,7 @@ disable-model-invocation: true
 | 스타일이 없고 접근성을 갖춘 UI 컴포넌트(다이얼로그, 팝오버, 메뉴, 셀렉트…) | [base-ui](https://base-ui.com) |
 | 명령 메뉴(⌘K 팔레트) | [cmdk](https://cmdk.paco.me) |
 | 토스트 / 알림 | [Sonner](https://sonner.emilkowal.ski) |
-| 드로어 / 바텀 시트 | [Vaul](https://vaul.emilkowal.ski) |
+| 드로어 / 바텀 시트 | [Base UI Drawer](https://base-ui.com/react/components/drawer) |
 | 일회용 비밀번호 / 인증 코드 입력 | [input-otp](https://input-otp.rodz.dev) |
 | 커스터마이즈할 수 있는 GUI / 컨트롤 패널 | [Leva](https://github.com/pmndrs/leva) |
 

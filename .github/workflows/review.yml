@@ -52,7 +52,7 @@ jobs:
           # sources.json에서 ref가 바뀐 플러그인을 찾는다.
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, subprocess
-          base = json.loads(subprocess.run(["git", "show", "origin/main:sources.json"], capture_output=True, text=True, check=True).stdout)
+          base = json.loads(subprocess.run(["git", "show", subprocess.run(["git", "merge-base", "origin/main", "HEAD"], capture_output=True, text=True, check=True).stdout.strip() + ":sources.json"], capture_output=True, text=True, check=True).stdout)
           head = json.load(open("sources.json"))
           [(n, s)] = [(n, s) for n, s in head.items() if base.get(n, {}).get("ref") != s["ref"]]
           print(f"name={n}\nrepo={s['repo']}\nfrom={base.get(n, {}).get('ref', '')}\nto={s['ref']}")

@@ -143,6 +143,7 @@ claude code는 이 readme와 가이드까지 포함한 pstack의 생성 사본�
 | [`/setup-pstack`](./skills/setup-pstack/SKILL.md) | pstack이 역할별로 쓸 모델을 고르고 싶을 때. 쓸 수 있는 모델을 감지하고 설정 rule을 쓴다. |
 | [`/reflect`](./skills/reflect/SKILL.md) | 긴 작업이 반영됐고 그 레시피를 스킬 수정으로 남기고 싶을 때. |
 | [`/correct`](./skills/correct/SKILL.md) | 에이전트가 같은 실수를 반복해 계속 바로잡고 있을 때. 기록에서 실수 유형을 캐내 각각을 통하는 가장 높은 수준에서 고치고(아키텍처, 그다음 타입과 lint와 ci, 그다음 테스트, 문서는 마지막), 규칙마다 그것을 강제하는 수단을 짝지은 표를 유지한다. |
+| [`/no-prose`](./skills/no-prose/SKILL.md) | 에이전트가 읽는 마크다운의 군더더기를 줄이고 싶을 때. 문서, 규칙, 스킬을 목록으로 만들고, 강제할 수 있는 주장은 코드, 타입, lint, 테스트로 바꾸고, 죽은 산문은 지우고, 남은 글 중 블라인드 제거 실험(ablation)을 통과하지 못한 것은 뺀다. |
 | [`/teach`](./skills/teach/SKILL.md) | 변경이나 하위 시스템을 요약으로 끝내지 않고 정말로 이해하고 싶을 때. how와 why를 실행하고 다이어그램을 하나씩 쌓아 가며 쉬운 설명 하나로 엮는다. |
 | [`/tdd`](./skills/tdd/SKILL.md) | 버그를 고치는데 값싼 로컬 테스트 경로가 있을 때. 실패하는 테스트를 먼저 쓰고 그다음에 고친다. |
 | [`/benchmark-checklist`](./skills/benchmark-checklist/SKILL.md) | 벤치마크를 돌렸거나 속도 향상이나 회귀를 측정했을 때. 보고하거나 그에 따라 행동하기 전에 그 숫자를 점검한다(병목, 튜닝, 오류, 반복 실행, end-to-end 관련성). |
@@ -201,6 +202,7 @@ tdd:               /tdd implement
 unslop:            새로 바꾼 부분 unslop 하고 좀 다듬어 줄래?
 reflect:           /reflect 너무 오래 걸렸다. 다음 실행에서 되풀이하지 않게 배운 걸 남겨.
 correct:           /correct
+no-prose:          /no-prose
 show-me-your-work: /show-me-your-work 돌아와서 검토할 수 있게 결정 기록을 남겨 줘.
 automate-me:       /automate-me
 help:              /poteto-help 이 브랜치 리뷰하려면 어떤 스킬을 써야 해?

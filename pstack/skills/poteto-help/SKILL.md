@@ -98,6 +98,7 @@ pstack은 Cursor용으로 만들었고, Claude Code에도 `/plugin marketplace a
 | 자기 작업 습관을 개인 모드 스킬로 만들기 | [`/automate-me`](../automate-me/SKILL.md) |
 | 끝난 작업에서 배운 것을 스킬 수정으로 바꾸기 | [`/reflect`](../reflect/SKILL.md) |
 | 이 저장소에서 에이전트가 같은 실수를 되풀이하지 않게 하기 | [`/correct`](../correct/SKILL.md) |
+| 에이전트가 읽는 산문을 감사하고, 강제할 수 있는 규칙은 코드와 검사로 바꾸고, 나머지는 블라인드 제거 실험(ablation)으로 쳐 내기 | [`/no-prose`](../no-prose/SKILL.md) |
 | 버튼이 webhook으로 Grok Bot을 깨우는 페이지 만들기 | [`/make-bot-ui`](../make-bot-ui/SKILL.md) |
 | pstack 안에서 길 찾기 | `/poteto-help` |
 
@@ -110,6 +111,7 @@ pstack은 Cursor용으로 만들었고, Claude Code에도 `/plugin marketplace a
 - `/interrogate`는 diff를 리뷰한다. `/blast-radius`는 diff 바깥의 깨짐을 찾고, 변경을 안전하게 만드는 사실 하나를 증명한다.
 - `/recall`은 최근 채팅들에 걸친 맥락을 다시 세운다. `/ketchup`은 사용자의 마지막 메시지 이후 이 채팅만 다룬다. 특정 채팅이나 브랜치 하나를 이어 받는 것은 Session pickup 플레이북이다.
 - `/figure-it-out`은 엄밀한 실행 하나를 설계한다. Autonomous run 플레이북은 작업 하나를 완료 조건까지 끌고 간다.
+- `/correct`는 에이전트가 되풀이하는 실수에서 출발해 수정을 새긴다. `/no-prose`는 기존 문서, 규칙, 스킬을 하향식으로 감사하고 블라인드 제거 실험을 통과하지 못한 산문을 지운다.
 
 pstack에 없는 것:
 

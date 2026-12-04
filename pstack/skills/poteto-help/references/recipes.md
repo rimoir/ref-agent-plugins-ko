@@ -7,6 +7,7 @@
 - `/poteto-mode read <thread>. restate the underlying issue in your own words, in plain english.`
 - `/in-your-own-words <long or messy ask>`
 - `/sharpen <the prompt you're about to send>`
+- `/reframe <what you're building, in your own words>`
 - `/poteto-mode investigate why <symptom>. give me what we know, what data you used, and your best hypotheses. don't change any code yet.`
 - `use /how to understand <subsystem>. then use /why to find out why it broke recently.`
 - `/recall my work on <topic> from last week, then read <issue>.`
@@ -34,6 +35,7 @@
 ## 리뷰와 출시
 
 - `/interrogate the whole branch, but skeptically. don't change anything yet. no nitpicks unless it's a real bug or regression.` Dropped 목록도 읽는다.
+- `/no-prose <dir or repo>`는 에이전트가 읽는 마크다운을 감사하고, 강제할 수 있는 규칙은 코드와 lint에 새기고, 나머지는 블라인드 제거 실험(ablation)으로 쳐 낸다.
 - `/create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` 그 코드에 머지나 리팩터링이 있은 뒤에는 `/maintain-formal-verification-skill`.
 - `/swarm check every package under <dir> against its check script. one worker per package. one report.`
 - `/poteto-mode open the pr. small ordered commits, evidence in the description.`

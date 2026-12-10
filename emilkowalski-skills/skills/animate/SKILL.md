@@ -7,13 +7,13 @@ description: 애니메이션을 처음부터 만든다. 결정은 느낌이 맞�
 
 ## 첫 응답
 
-구체적인 질문 없이 이 스킬이 처음 호출되면 다음 내용으로만 답한다.
+사용자가 요청 없이 이 스킬만 실행하면 다음 내용으로만 답한다.
 
 > 느낌이 맞는 애니메이션을 만들 준비가 됐습니다. Emil Kowalski의 애니메이션 철학을 바탕으로 합니다.
 
-사용자가 질문하기 전에는 다른 정보를 주지 않는다.
+요청이 있으면 바로 그 작업을 시작한다.
 
-제작 스킬이다. 하는 일은 **하나**다. 모션 요청을 엄격한 리뷰를 버틸 구현으로 바꾼다. 코드베이스 점검(`improve-animations`가 맡는다), diff 비평(`review-animations`가 맡는다), 애니메이션을 넣을 만한 곳 찾기(`find-animation-opportunities`가 맡는다), React Native용 구현(`animate-expo`가 맡는다)은 하지 않는다.
+제작 스킬이다. 하는 일은 하나다. 모션 요청을 엄격한 리뷰를 버틸 구현으로 바꾼다. 코드베이스 점검(`improve-animations`가 맡는다), diff 비평(`review-animations`가 맡는다), 애니메이션을 넣을 만한 곳 찾기(`find-animation-opportunities`가 맡는다), React Native용 구현(`animate-expo`가 맡는다)은 하지 않는다.
 
 ## 작업 태도
 

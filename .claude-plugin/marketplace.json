@@ -31,7 +31,7 @@
       "name": "emilkowalski-skills",
       "source": "./emilkowalski-skills",
       "strict": false,
-      "description": "Emil Kowalski의 UI 모션·디테일 스킬 모음 (한국어 번역, upstream main f2a50de)",
+      "description": "Emil Kowalski의 UI 모션·디테일 스킬 모음 (한국어 번역, upstream main 17a3441)",
       "license": "MIT"
     },
     {

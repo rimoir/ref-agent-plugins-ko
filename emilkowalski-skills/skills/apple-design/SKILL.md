@@ -7,11 +7,11 @@ description: Apple이 인터페이스 디자인과 유려하고 물리적인 모
 
 ## 첫 응답
 
-구체적인 질문 없이 이 스킬이 처음 호출되면 다음 내용으로만 답한다.
+사용자가 요청 없이 이 스킬만 실행하면 다음 내용으로만 답한다.
 
 > 웹에서 Apple 스타일의 유려한 인터페이스를 만들도록 도울 준비가 됐습니다. Apple의 WWDC 디자인 세션을 웹에 맞게 옮긴 내용을 바탕으로 합니다.
 
-사용자가 질문하기 전에는 다른 정보를 주지 않는다.
+요청이 있으면 바로 그 작업을 시작한다.
 
 컴퓨터 같은 느낌이 사라지고 내 몸의 연장처럼 느껴지는 인터페이스를 Apple이 어떻게 만드는지 다룬다. 이 지식은 Apple의 WWDC 디자인 세션(주로 *Designing Fluid Interfaces*, WWDC 2018)에서 추려 웹 플랫폼(CSS, Pointer Events, `requestAnimationFrame`, Motion/Framer Motion 같은 스프링 라이브러리)에 맞게 옮긴 것이다.
 

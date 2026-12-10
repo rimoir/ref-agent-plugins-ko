@@ -68,6 +68,7 @@ Claude Code에서는 플러그인으로 설치할 수도 있다.
 - **[mobile-native](https://aiforui.dev/skills/mobile-native)**: 웹 앱이 휴대폰에서 네이티브 앱처럼 느껴지게 한다. 탭한 뒤 남는 hover 상태, 탭 하이라이트 깜빡임, 100vh 버그, 페이지를 확대하는 입력 필드, 반응이 늦은 탭, 안전 영역, 그 밖에 웹사이트와 앱을 가르는 작은 수정들을 다룬다.
 - **[break-ui](https://aiforui.dev/skills/break-ui)**: 만든 UI에 최악의 데이터를 넣어 깨뜨려 본다. 긴 이름, 특이한 이메일, 한 글자 이름, 아주 큰 개수, 빈 목록, 긴 라벨 같은 것이다.
 - **[fix-layout-shift](https://aiforui.dev/skills/fix-layout-shift)**: 모든 페이지를 느린 연결에서 모바일과 데스크톱 너비로 불러와 로드 중과 인터랙션 뒤의 레이아웃 이동을 빠짐없이 기록하고, 증상이 아니라 원인을 고친다. 수정마다 전후 영상도 받는다.
+- **[interrupt-ui](https://aiforui.dev/skills/interrupt-ui)**: 앱의 모든 애니메이션을 중간에 끊어 보고, 튀거나 처음부터 다시 시작하거나 클릭을 무시하는 것을 고친다.
 - **[learn-taste](https://aiforui.dev/skills/learn-taste)**: 세션 끝에 돌린다. 직접 고친 부분까지 포함해 디자인 수정을 모두 모으고, 하나하나를 이유가 붙은 규칙으로 바꿔 `DESIGN.md`에 넣는다. 그래서 다음 에이전트가 같은 실수를 하지 않는다.
 - **[ask-emil](https://aiforui.dev/skills/ask-emil)**: 어떤 스킬을 쓸지 모르겠다면 상황을 설명한다. 아이디어부터 출시까지, 맞는 스킬이나 맞는 스킬 순서를 짚어 준다.
 - **[ask-sonner](https://aiforui.dev/skills/ask-sonner)**: 내가 만든 토스트 라이브러리 [Sonner](https://sonner.emilkowal.ski)를 쓰는 안내서다. 설정, 스타일링, 레시피, 가장 흔한 문제의 해결법을 담았다.

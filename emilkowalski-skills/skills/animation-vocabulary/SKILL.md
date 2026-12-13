@@ -177,3 +177,7 @@ description: 웹 애니메이션이나 모션 효과를 막연하게 묘사한 �
 - **Spatial consistency**: 상태가 바뀌어도 요소가 정체성과 위치를 유지하도록 애니메이션해, 사용자가 무엇이 어디로 갔는지 놓치지 않게 한다.
 - **Hardware acceleration**: transform과 opacity를 애니메이션하면 GPU가 모션을 부드럽게 유지한다.
 - **Reduced motion**: 사용자의 prefers-reduced-motion 설정을 존중해 모션을 줄이거나 없앤다.
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/animation-vocabulary

@@ -3,7 +3,7 @@ name: ponytail-task-to-pr
 description: >
   작업을 GitHub PR로 만들고, 남은 것이 없을 때까지 리뷰하고 고친다. 워크트리,
   브랜치, 코드, 테스트, PR을 만들고 리뷰 라운드를 최대 10번 돈다. 라운드마다 새
-  ponytail-review 에이전트가 인라인 코멘트를 달고, 그 코멘트를 고치거나 답한 뒤
+  ponytail-review 에이전트가 인라인 코멘트를 달고, 그 코멘트를 고치고 답한 뒤
   해결 처리한다. GitHub에 푸시하고 글을 올리므로, 사용자가 /ponytail-task-to-pr
   명령을 직접 부를 때만 실행하고 스스로 실행하지 않는다. 티켓 URL이나 ID, 일반
   텍스트, 대화에서 이야기한 작업을 받고, 열린 PR을 이어 가려면 PR 링크를 받는다.

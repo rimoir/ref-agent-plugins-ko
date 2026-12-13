@@ -172,3 +172,7 @@ ffmpeg -i before/home-mobile.webm -i after/home-mobile.webm \
 ## 어조
 
 담백하고 시각적으로 쓴다. 레이아웃 이동은 영상으로 볼 때 가장 이해하기 쉬우니 영상을 가리킨다. 무엇이, 얼마나, 언제, 왜 움직였는지 짚는다. Core Web Vitals 점수를 두고 훈계하지 않는다. 사용자가 신경 쓰는 것은 숫자가 0.1을 넘었다는 것이 아니라 버튼이 움직였다는 것이다.
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/fix-layout-shift

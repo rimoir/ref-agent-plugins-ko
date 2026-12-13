@@ -86,3 +86,7 @@ toast.success('Uploaded', { id });
 | 밀어서 닫기 방향이 틀림 / 동작하지 않음 | 방향은 `position`에서 정해진다. Toaster의 `swipeDirections`로 덮어쓴다. |
 | 토스트가 모든 Toaster에 나타남 | Toaster가 여럿이면 대상을 지정해야 한다. Toaster마다 `id`를 주고 `toast()` 호출에 `toasterId`를 넘긴다. |
 | 모바일에서 화면 가장자리에 너무 붙는 토스트 | `offset`(데스크톱, 기본값 24px)과 `mobileOffset`(<600px, 기본값 16px)을 쓴다. 숫자, CSS 문자열, 면마다 값을 주는 객체를 받는다. |
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/ask-sonner

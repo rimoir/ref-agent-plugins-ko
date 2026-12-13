@@ -74,3 +74,7 @@ disable-model-invocation: true
 | "빨리 누르면 튀어" | `/interrupt-ui` |
 | "그 통통 튀는 거 뭐라고 해?" | `/animation-vocabulary` |
 | "그 실수 그만해" | `/learn-taste` |
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/ask-emil

@@ -8,7 +8,7 @@
     {
       "name": "ponytail",
       "source": "./ponytail",
-      "description": "가장 단순하게 동작하는 해법을 강제하는 게으른 시니어 개발자 모드 (한국어 번역, upstream v5.3.3)",
+      "description": "가장 단순하게 동작하는 해법을 강제하는 게으른 시니어 개발자 모드 (한국어 번역, upstream v5.4.0)",
       "license": "MIT"
     },
     {

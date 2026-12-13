@@ -10,7 +10,7 @@
   "ponytail": {
     "repo": "DietrichGebert/ponytail",
     "track": "tag",
-    "ref": "v5.3.3",
+    "ref": "v5.4.0",
     "test": [
       "npm test",
       "node scripts/check-versions.js",

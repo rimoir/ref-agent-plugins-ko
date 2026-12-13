@@ -67,6 +67,6 @@ node scripts/check-rule-copies.js
 npm test
 ```
 
-OpenClaw 스킬 패키지(`.openclaw/skills/`)는 `skills/`에서 생성한다. 스킬을 바꾼 뒤에는 `node scripts/build-openclaw-skills.js`를 다시 돌린다. 패키지가 오래되면 테스트가 실패한다. ClawHub에 스킬을 배포하려면 `clawhub login`을 한 번 실행한 뒤 `node scripts/publish-openclaw-skills.js`를 돌린다 (`package.json` 버전으로 여섯 개를 모두 배포한다. 미리 보려면 `--dry-run`을 붙인다).
+OpenClaw 스킬 패키지(`.openclaw/skills/`)는 `skills/`에서 생성한다. 스킬을 바꾼 뒤에는 `node scripts/build-openclaw-skills.js`를 다시 돌린다. 패키지가 오래되면 테스트가 실패한다. ClawHub에 스킬을 배포하려면 `clawhub login`을 한 번 실행한 뒤 `node scripts/publish-openclaw-skills.js`를 돌린다 (`package.json` 버전으로 모두 배포한다. 미리 보려면 `--dry-run`을 붙인다).
 
 정확성 벤치마크는 이메일과 CSV 검사에 Python을 띄운다. `python`보다 `python3`을 먼저 시도한다. CSV 검사에는 로컬에 `pandas`가 설치되어 있어야 한다.

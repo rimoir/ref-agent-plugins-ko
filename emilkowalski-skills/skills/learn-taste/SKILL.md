@@ -155,3 +155,7 @@ DESIGN.md나 섹션이 없으면 만든다.
 | `/learn-taste <sessions>` | 지목한 세션이나 최근 N개 세션의 기록도 읽는다 |
 | `write all` / `write 1, 3` | 마지막 보고서에서 승인한 항목을 쓴다 |
 | `/learn-taste prune` | DESIGN.md를 읽고 중복은 합치고, 모순은 고치고, 막연한 규칙은 더 엄격하게 쓰자고 제안한다. 제안하고 멈추는 규칙은 같다 |
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/learn-taste

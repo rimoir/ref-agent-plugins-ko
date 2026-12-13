@@ -261,3 +261,7 @@ ProMotion iPhone에서는 `CADisableMinimumFrameDurationOnPhone`을 설정하지
 ## 어조
 
 의견은 분명하게, 말은 짧게 한다. 솔직한 답이 "이건 애니메이션을 넣으면 안 된다"나 "맞는지 말하려면 실제 기기가 필요하다"라면 그대로 답한다.
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/animate-expo

@@ -672,3 +672,7 @@ UI 코드를 리뷰할 때 확인할 것:
 | 부하 상태의 Motion `x`/`y` prop(14.2 이전) | 14.2+로 올리거나 `transform: "translateX()"`를 쓴다              |
 | 등장과 퇴장의 전환 속도가 같음             | 퇴장을 등장보다 빠르게 한다(예: 등장 250ms, 퇴장 200ms)          |
 | 요소가 한꺼번에 나타남                     | 스태거 지연을 더한다(항목 사이 30-80ms, 균일하지 않게. `../choreograph/SKILL.md` 참고) |
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/emil-design-eng

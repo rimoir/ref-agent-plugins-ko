@@ -68,3 +68,7 @@ DevTools의 Animations 패널에서 애니메이션을 느리게 해 튐을 본 
 | 설정 다이얼로그 | 닫히는 동안 페이지 클릭 | 200ms 동안 클릭이 사라짐 | 닫힐 때 `pointer-events: none`(`dialog.tsx:31`) |
 
 그다음 시도했지만 깨지지 않은 것과 실제 휴대폰에서 실제 손가락으로 확인해야 하는 것을 적는다. 영상을 녹화했다면 링크를 걸고, 코드만 읽었다면 그렇다고 밝힌다.
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/interrupt-ui

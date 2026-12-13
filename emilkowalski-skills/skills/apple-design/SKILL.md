@@ -285,3 +285,7 @@ Apple은 글자가 크기에 따라 모양을 바꾸도록 디자인한다. 웹�
 | 반투명 UI | `backdrop-filter` 레이어 | 콘텐츠가 그 밑으로 스크롤 |
 | 자간 | 크기마다 다르게, 절대 고정하지 않음 | 큰 텍스트는 좁힘(`-0.02em`), 본문은 `0` 근처 |
 | 동작 줄이기 | 슬라이드/스프링 대신 크로스페이드 | `@media (prefers-reduced-motion)` |
+
+---
+
+이 스킬의 적용 전후 예시와 문서: https://aiforui.dev/skills/apple-design

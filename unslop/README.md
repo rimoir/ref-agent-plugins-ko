@@ -1,6 +1,6 @@
 # unslop
 
-Damir Sokolovsky([@heydamir](https://x.com/heydamir))가 만들었다. X에서 [Unslopping 시리즈](https://x.com/heydamir/status/2115063463063998736)를 시작한 사람이다.
+Damir Sokolovsky([@heydamir](https://x.com/heydamir))가 만들었다. X에서 [Unslopping 시리즈](https://x.com/heydamir/status/2115063463063998736)를 시작한 사람이다. 다른 작업은 [heydamir.design](https://heydamir.design)에서 볼 수 있다.
 
 ![바이브 코딩한 대시보드에서 슬롭이 한 프레임씩 걷혀 나가는 모습](skills/unslop/references/refs/story-dashboard-frames.webp)
 
@@ -89,7 +89,7 @@ Claude Code에서는 `/unslop` 뒤에 원하는 것을 입력한다. 다른 스�
 
 ## unslopper 고용하기
 
-디자이너에게 맡기고 싶은가? Damir가 [heydamir.design/unslop](https://heydamir.design/unslop)에서 핵심 화면 하나를 3일 안에 사용 중인 스택으로 unslop해 준다.
+디자이너에게 맡기고 싶은가? Damir가 [heydamir.design/unslop](https://heydamir.design/unslop)에서 $199에 제품을 리뷰해 주거나, 핵심 화면 하나를 3일 안에 사용 중인 스택으로 unslop해 준다.
 
 ## 라이선스
 

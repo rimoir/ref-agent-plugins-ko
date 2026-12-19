@@ -2,7 +2,7 @@
 
 `improve-animations`가 쓰는 모든 계획은 이 구조를 따른다. 실행자는 맥락도 안목도 전혀 없는, 능력이 더 낮은 모델일 수 있다. 그래서 계획에는 모든 것을 정확하게 담는다. '위의 점검 결과'나 '앞서 논의한 이징' 같은 참조는 쓰지 않는다.
 
-```markdown
+````markdown
 # NNN — <Short imperative title>
 
 - **Status**: TODO
@@ -16,23 +16,23 @@
 What is wrong, where, and why it matters to how the product feels. Cite every
 location as `path/to/file.tsx:123` and include the current code verbatim:
 
-​```css
+```css
 /* src/components/dropdown.css:14 — current */
 .dropdown { transition: all 400ms ease-in; }
-​```
+```
 
 ## Target
 
 The exact end state. Every value spelled out — curves, durations, spring
 configs, media queries. Never "use a nicer easing":
 
-​```css
+```css
 /* target */
 .dropdown {
   transition: transform 200ms var(--ease-out), opacity 200ms var(--ease-out);
   transform-origin: var(--transform-origin);
 }
-​```
+```
 
 ## Repo conventions to follow
 
@@ -63,7 +63,7 @@ imitate (token names, file placement, prop patterns):
   - In DevTools, set playback to 10% (Animations panel) and confirm <detail>.
   - Toggle `prefers-reduced-motion` (Rendering panel) and confirm movement is dropped but opacity feedback remains.
 - **Done when**: <machine- or eye-checkable completion criteria>.
-```
+````
 
 ## 계획 작성자를 위한 메모
 

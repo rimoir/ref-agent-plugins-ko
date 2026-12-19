@@ -23,7 +23,7 @@ UI를 깨뜨리는 현실적인 값을 컴포넌트가 렌더링하는 값의 �
 | `María José de la Cruz y Fernández` | 소문자 연결어. 이니셜 `Md`나 `MF`, "성" 기준 정렬 |
 | `dana` | 모두 소문자. 그래도 이니셜은 대문자여야 함 |
 | `🦊 Fox` | 이모지로 시작함. `.charAt(0)`이 서로게이트 쌍의 절반(`�`)을 돌려줌 |
-| `👩🏽‍💻 Priya` | ZWJ 이모지 시퀀스. `.length`가 7 이상이고 잘라 내면 조각조각 깨짐 |
+| `"\u{1F469}\u{1F3FD}\u200D\u{1F4BB} Priya"` (woman technologist, medium skin tone) | ZWJ 이모지 시퀀스. `.length`가 7 이상이고 잘라 내면 조각조각 깨짐 |
 | `  Sam   Lee ` | 앞뒤 공백과 연속 공백. 빈 단어로 만든 이니셜, 이상한 간격 |
 | *(missing)* | 이름이 아예 없고 이메일만 있음. UI가 무언가로 대체해야 함 |
 

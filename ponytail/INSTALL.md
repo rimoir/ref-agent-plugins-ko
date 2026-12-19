@@ -58,7 +58,7 @@ pi install git:github.com/DietrichGebert/ponytail
 
 ## Kimi Code
 
-Kimi Code에서 `/plugins install https://github.com/DietrichGebert/ponytail`을 실행한 뒤 `/reload`하거나 새 세션을 시작한다. 플러그인은 매 턴 [`AGENTS.md`](AGENTS.md)를 시스템 프롬프트에 넣고 스킬 여섯 개를 추가한다. Kimi는 이 스킬을 `/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`로도 제공한다. 레벨 전환(`/ponytail lite`)은 그 턴에만 스킬을 불러온다. Kimi에는 지속되는 모드 플래그가 없다.
+Kimi Code에서 `/plugins install https://github.com/DietrichGebert/ponytail`을 실행한 뒤 `/reload`하거나 새 세션을 시작한다. 플러그인은 매 턴 [`AGENTS.md`](AGENTS.md)를 시스템 프롬프트에 넣고 스킬을 추가한다. Kimi는 이 스킬을 `/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`, `/ponytail-task-to-pr`로도 제공한다. 레벨 전환(`/ponytail lite`)은 그 턴에만 스킬을 불러온다. Kimi에는 지속되는 모드 플래그가 없다.
 
 ## Oh My Pi (omp)
 
@@ -108,7 +108,7 @@ Qwen Code도 같은 확장을 설치한다. `qwen extensions install DietrichGeb
 
 ## Qoder
 
-Qoder는 저장소 루트의 `AGENTS.md`를 항상 켜진 컨텍스트로 자동으로 불러오므로, 체크아웃에서 ponytail을 돌리면 설정할 것이 없다. 프로젝트별 규칙을 쓰려면 [`.qoder/rules/ponytail.md`](.qoder/rules/ponytail.md)를 프로젝트의 `.qoder/rules/`에 복사한다. ponytail 스킬 여섯 개(`/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`)는 Qoder의 스킬 시스템으로 쓸 수 있다. [`.qoder-plugin/plugin.json`](.qoder-plugin/plugin.json)의 플러그인 매니페스트가 `skills/` 디렉터리를 가리킨다.
+Qoder는 저장소 루트의 `AGENTS.md`를 항상 켜진 컨텍스트로 자동으로 불러오므로, 체크아웃에서 ponytail을 돌리면 설정할 것이 없다. 프로젝트별 규칙을 쓰려면 [`.qoder/rules/ponytail.md`](.qoder/rules/ponytail.md)를 프로젝트의 `.qoder/rules/`에 복사한다. ponytail 스킬(`/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`, `/ponytail-task-to-pr`)은 Qoder의 스킬 시스템으로 쓸 수 있다. [`.qoder-plugin/plugin.json`](.qoder-plugin/plugin.json)의 플러그인 매니페스트가 `skills/` 디렉터리를 가리킨다.
 
 플러그인 수준의 전체 지원(모드 자동 활성화와 매 프롬프트 규칙 세트 주입)을 원하면 ponytail을 Qoder 플러그인으로 설치한다 (`qodercli plugins install <path-to-ponytail>`). 매니페스트가 [`hooks/qoder-hooks.json`](hooks/qoder-hooks.json)을 불러오고 Qoder가 `${QODER_PLUGIN_ROOT}`를 채운다. 플러그인 없이 쓰려면 그 훅을 `.qoder/settings.json`에 복사하고 `${QODER_PLUGIN_ROOT}`를 ponytail 체크아웃 경로로 바꾼다. Qoder의 `UserPromptSubmit` 훅은 첫 프롬프트에서 기본 모드를 켜고 매 턴 규칙 세트를 주입한다. `task|Task` 매처를 쓰는 `PreToolUse`는 서브에이전트에 규칙 세트를 주입한다. 레벨 전환(`/ponytail lite|full|ultra|off`)은 자동으로 동작한다.
 
@@ -118,7 +118,7 @@ Qoder는 저장소 루트의 `AGENTS.md`를 항상 켜진 컨텍스트로 자동
 agy plugin install https://github.com/DietrichGebert/ponytail
 ```
 
-스킬 여섯 개를 설치한다. Antigravity는 `/ponytail` 명령도 스킬로 바꾸므로 `/ponytail-review` 같은 [슬래시 명령으로 부른다](https://www.antigravity.google/docs/skills#slash-command-conversion). 수명 주기 훅이 없어서 레벨이 유지되지 않는다. 항상 켜진 규칙 세트를 쓰려면 [`AGENTS.md`](AGENTS.md)를 프로젝트에 복사한다. Antigravity는 이 파일을 [작업 공간 규칙으로 읽는다](https://www.antigravity.google/docs/rules). Antigravity CLI 1.3.3에서 설치를 확인했다.
+스킬을 설치한다. Antigravity는 `/ponytail` 명령도 스킬로 바꾸므로 `/ponytail-review` 같은 [슬래시 명령으로 부른다](https://www.antigravity.google/docs/skills#slash-command-conversion). 수명 주기 훅이 없어서 레벨이 유지되지 않는다. 항상 켜진 규칙 세트를 쓰려면 [`AGENTS.md`](AGENTS.md)를 프로젝트에 복사한다. Antigravity는 이 파일을 [작업 공간 규칙으로 읽는다](https://www.antigravity.google/docs/rules). Antigravity CLI 1.3.3에서 설치를 확인했다.
 
 ## Hermes Agent
 
@@ -133,7 +133,7 @@ git clone https://github.com/DietrichGebert/ponytail.git ~/.hermes/plugins/ponyt
 hermes plugins enable ponytail
 ```
 
-설치 후 Hermes를 재시작한다. 플러그인은 LLM 턴마다 그 전에 현재 Ponytail 모드를 주입하고, 함께 든 스킬을 `ponytail:<skill>`로 등록하며, `/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`를 추가한다. 공유 게이트웨이에서는 Hermes의 슬래시 명령 접근 제어로 `/ponytail`을 신뢰하는 사용자만 쓰도록 제한한다. 실행 중 모드는 프로세스 안에서만 유지된다.
+설치 후 Hermes를 재시작한다. 플러그인은 LLM 턴마다 그 전에 현재 Ponytail 모드를 주입하고, 함께 든 스킬을 `ponytail:<skill>`로 등록하며, `/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`, `/ponytail-task-to-pr`를 추가한다. 공유 게이트웨이에서는 Hermes의 슬래시 명령 접근 제어로 `/ponytail`을 신뢰하는 사용자만 쓰도록 제한한다. 실행 중 모드는 프로세스 안에서만 유지된다.
 
 ## CodeWhale
 
@@ -168,7 +168,7 @@ grok plugin install DietrichGebert/ponytail --trust
 enabled = ["ponytail"]
 ```
 
-새 세션을 시작한다 (또는 플러그인을 다시 불러온다). 스킬은 `/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`로 보인다. `grok inspect`로 확인한다. Grok은 스킬 설명을 보고 코딩 작업에 ponytail을 자동으로 불러올 수 있다. 명시적으로 켜야 할 때는 `/ponytail`(또는 `/ponytail lite`, `/ponytail full`, `/ponytail ultra`)을 쓴다. Grok의 SessionStart 출력은 지시를 주입할 수 없어서 Grok 라이프사이클 훅은 쓰지 않는다.
+새 세션을 시작한다 (또는 플러그인을 다시 불러온다). 스킬은 `/ponytail`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`, `/ponytail-task-to-pr`로 보인다. `grok inspect`로 확인한다. Grok은 스킬 설명을 보고 코딩 작업에 ponytail을 자동으로 불러올 수 있다. 명시적으로 켜야 할 때는 `/ponytail`(또는 `/ponytail lite`, `/ponytail full`, `/ponytail ultra`)을 쓴다. Grok의 SessionStart 출력은 지시를 주입할 수 없어서 Grok 라이프사이클 훅은 쓰지 않는다.
 
 플러그인 없이도 체크아웃에서 `AGENTS.md`로 지시문만 쓰는 방식은 여전히 동작한다.
 
@@ -178,7 +178,7 @@ enabled = ["ponytail"]
 goose plugin install https://github.com/DietrichGebert/ponytail.git
 ```
 
-스킬 여섯 개를 `ponytail:ponytail`, `ponytail:ponytail-review` 같은 이름으로 가져온다. 항상 켜진 규칙을 쓰려면 [`AGENTS.md`](AGENTS.md)를 `~/.agents/AGENTS.md`(또는 프로젝트 안)에 복사한다. `~/.config/goose/.goosehints`도 된다. Goose에는 라이프사이클 훅이 없어서 레벨이 유지되지 않는다.
+스킬을 `ponytail:ponytail`, `ponytail:ponytail-review` 같은 이름으로 가져온다. 항상 켜진 규칙을 쓰려면 [`AGENTS.md`](AGENTS.md)를 `~/.agents/AGENTS.md`(또는 프로젝트 안)에 복사한다. `~/.config/goose/.goosehints`도 된다. Goose에는 라이프사이클 훅이 없어서 레벨이 유지되지 않는다.
 
 ## Cursor
 
@@ -197,13 +197,13 @@ node ponytail/scripts/cursor-hooks.js install
 
 ## Skills CLI
 
-[skills CLI](https://skills.sh)는 ponytail 스킬 여섯 개를 여러 에이전트의 스킬 폴더에 복사한다.
+[skills CLI](https://skills.sh)는 ponytail 스킬을 여러 에이전트의 스킬 폴더에 복사한다.
 
 ```bash
 npx skills add DietrichGebert/ponytail
 ```
 
-`--agent`로 에이전트를 고르고(IBM Bob이면 `--agent bob`), `--skill '*'`로 묻지 않고 여섯 개를 모두 받으며, 프로젝트 대신 사용자 범위로 설치하려면 `--global`을 붙인다. 이 방법은 스킬만 설치한다. 항상 켜진 규칙 세트도 쓰려면 [`AGENTS.md`](AGENTS.md)를 함께 넣거나 위의 플러그인 중 하나를 쓴다.
+`--agent`로 에이전트를 고르고(IBM Bob이면 `--agent bob`), `--skill '*'`로 묻지 않고 모두 받으며, 프로젝트 대신 사용자 범위로 설치하려면 `--global`을 붙인다. 이 방법은 스킬만 설치한다. 항상 켜진 규칙 세트도 쓰려면 [`AGENTS.md`](AGENTS.md)를 함께 넣거나 위의 플러그인 중 하나를 쓴다.
 
 ## 그 밖의 에이전트 (규칙 파일만)
 
@@ -231,7 +231,7 @@ Jules(Google)는 저장소 루트의 `AGENTS.md`를 읽는다. 이 저장소에 
 | Grok Build | `grok plugin uninstall ponytail` |
 | Pi agent | `pi uninstall ponytail` |
 | Kimi Code | Kimi Code에서 `/plugins`를 연 뒤 ponytail 제거 |
-| Skills CLI | `npx skills remove ponytail ponytail-audit ponytail-debt ponytail-gain ponytail-help ponytail-review` (설치할 때와 같은 `--agent` / `--global` 플래그) |
+| Skills CLI | `npx skills remove ponytail ponytail-audit ponytail-debt ponytail-gain ponytail-help ponytail-review ponytail-task-to-pr` (설치할 때와 같은 `--agent` / `--global` 플래그) |
 | Oh My Pi (omp) | `omp plugin uninstall ponytail@ponytail`, 그다음 `omp plugin marketplace remove ponytail` |
 | OpenCode | `opencode plugin remove @dietrichgebert/ponytail` |
 | Cursor 훅 | `node scripts/cursor-hooks.js uninstall` (프로젝트 수준 설치면 `--project` 추가). `hooks.json`에서 ponytail 항목만 지운다 |

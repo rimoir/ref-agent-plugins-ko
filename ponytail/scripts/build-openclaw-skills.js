@@ -23,6 +23,7 @@ const DESCRIPTIONS = {
   'ponytail-debt': 'shortcut: 주석을 모두 모아 부채 목록 하나로 만든다. 미뤄 둔 작업을 잊지 않고 관리하게 한다. 한 번만 실행하는 보고서다.',
   'ponytail-gain': '에이전트 벤치마크 평균으로 측정한 ponytail의 효과(코드 감소, 비용 감소, 속도 향상)를 점수표로 보여 준다. 한 번만 표시한다.',
   'ponytail-help': 'ponytail의 모드, 스킬, 명령을 한눈에 보는 참고 카드다. 한 번만 표시한다.',
+  'ponytail-task-to-pr': '작업을 넣으면 리뷰를 마친 GitHub PR이 나온다. 코드를 짜고 PR을 연 뒤, 남은 지적이 없을 때까지 모든 코멘트를 고치는 리뷰 라운드를 돈다. 직접 부를 때만 실행한다.',
 };
 
 const NAMES = Object.keys(DESCRIPTIONS);

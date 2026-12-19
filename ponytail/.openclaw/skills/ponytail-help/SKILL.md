@@ -29,6 +29,7 @@ license: MIT
 | **ponytail-audit** | `/ponytail-audit` | 같은 품질 리뷰를 저장소 전체에 하고 순위를 매긴다. |
 | **ponytail-debt** | `/ponytail-debt` | 의도적 단순화를 표시한 `shortcut:` 주석을 모아 추적할 수 있는 부채 목록으로 만든다. |
 | **ponytail-gain** | `/ponytail-gain` | 측정한 효과를 보여 주는 점수표: 코드 감소, 비용 감소, 속도 향상. |
+| **ponytail-task-to-pr** | `/ponytail-task-to-pr` | 작업을 넣으면 리뷰를 마친 GitHub PR이 나온다. 코드를 짜고 PR을 연 뒤, 남은 지적이 없을 때까지 리뷰 라운드를 돈다. 직접 부를 때만 실행한다. |
 | **ponytail-help** | `/ponytail-help` | 이 카드를 보여 준다. |
 
 Codex CLI와 IDE 확장에서는 `$ponytail:ponytail`, `$ponytail:ponytail-review`, `$ponytail:ponytail-help`로 스킬을 호출한다.

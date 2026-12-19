@@ -10,7 +10,7 @@
   "ponytail": {
     "repo": "DietrichGebert/ponytail",
     "track": "tag",
-    "ref": "v5.3.3",
+    "ref": "v5.4.0",
     "test": [
       "npm test",
       "node scripts/check-versions.js",
@@ -56,7 +56,7 @@
   "emilkowalski-skills": {
     "repo": "emilkowalski/skills",
     "track": "main",
-    "ref": "8660ace",
+    "ref": "82d613b",
     "summary": "Emil Kowalski의 UI 모션·디테일 스킬 모음",
     "marketplace": {
       "strict": false,

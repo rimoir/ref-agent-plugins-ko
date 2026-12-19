@@ -17,6 +17,7 @@ hermes plugins enable ponytail
 - `/ponytail-audit [target]`
 - `/ponytail-debt`
 - `/ponytail-gain`
+- `/ponytail-task-to-pr [task]`
 - `/ponytail-help`
 
-함께 들어 있는 스킬은 `ponytail:ponytail`, `ponytail:ponytail-review`, `ponytail:ponytail-audit`, `ponytail:ponytail-debt`, `ponytail:ponytail-gain`, `ponytail:ponytail-help`라는 이름으로 쓸 수 있다.
+함께 들어 있는 스킬은 `ponytail:ponytail`, `ponytail:ponytail-review`, `ponytail:ponytail-audit`, `ponytail:ponytail-debt`, `ponytail:ponytail-gain`, `ponytail:ponytail-help`, `ponytail:ponytail-task-to-pr`라는 이름으로 쓸 수 있다.

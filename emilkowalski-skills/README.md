@@ -64,6 +64,7 @@ Claude Code에서는 플러그인으로 설치할 수도 있다.
 - **[apple-design](https://aiforui.dev/skills/apple-design)**: Apple의 WWDC 디자인 세션에서 추려 웹에 맞게 옮긴, 인터페이스 디자인과 유려한 모션의 원칙이다.
 - **[gestures](https://aiforui.dev/skills/gestures)**: 손가락을 1:1로 따라가고, 놓는 순간의 속도를 이어받고, 애니메이션 도중에도 잡을 수 있는 드래그, 스와이프, 시트 인터랙션을 만든다.
 - **[pick-ui-library](https://aiforui.dev/skills/pick-ui-library)**: AI가 토스트 컴포넌트를 직접 짜거나 버려진 패키지를 설치하게 두지 않고 내가 쓰고 믿는 라이브러리 중에서 에이전트가 작업에 맞는 것을 고르게 한다.
+- **[ui-research](https://aiforui.dev/skills/ui-research)**: 만들기 전에 가장 잘 만든 제품들이 그 UI 문제를 어떻게 푸는지 조사하고, 정확한 값이 담긴 추천 하나를 받는다. 핸드오프를 요청하면 다른 에이전트에 붙여 넣을 수 있는 프롬프트를 받는다.
 - **[prototype](https://aiforui.dev/skills/prototype)**: 설명한 UI 조각을 서로 다른 여러 버전으로 만들고 선택기로 하나씩 넘겨 본다.
 - **[mobile-native](https://aiforui.dev/skills/mobile-native)**: 웹 앱이 휴대폰에서 네이티브 앱처럼 느껴지게 한다. 탭한 뒤 남는 hover 상태, 탭 하이라이트 깜빡임, 100vh 버그, 페이지를 확대하는 입력 필드, 반응이 늦은 탭, 안전 영역, 그 밖에 웹사이트와 앱을 가르는 작은 수정들을 다룬다.
 - **[break-ui](https://aiforui.dev/skills/break-ui)**: 만든 UI에 최악의 데이터를 넣어 깨뜨려 본다. 긴 이름, 특이한 이메일, 한 글자 이름, 아주 큰 개수, 빈 목록, 긴 라벨 같은 것이다.
